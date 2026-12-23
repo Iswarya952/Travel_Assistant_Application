@@ -204,6 +204,26 @@ div.stButton > button:hover {
 footer {
     visibility: hidden;
 }
+/* Fix typing visibility */
+[data-testid="stChatInput"] textarea {
+    color: #000000 !important;
+    -webkit-text-fill-color: #000000 !important;
+    background-color: #FFFFFF !important;
+    caret-color: #000000 !important;
+    opacity: 1 !important;
+}
+
+[data-testid="stChatInput"] textarea::placeholder {
+    color: #666666 !important;
+    -webkit-text-fill-color: #666666 !important;
+    opacity: 1 !important;
+}
+
+[data-testid="stChatInput"] textarea:focus {
+    color: #000000 !important;
+    -webkit-text-fill-color: #000000 !important;
+}
+
 
 </style>
 """, unsafe_allow_html=True)
